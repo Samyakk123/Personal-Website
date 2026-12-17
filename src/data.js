@@ -64,19 +64,11 @@ export const experience = [
       "Accelerated real-time trading workflows by optimizing WebSocket data preloading and caching, improving data delivery speed by 50% and reducing latency by 3 seconds across orderbooks, order forms, and live market data.",
       "Improved trading responsiveness through on-demand data loading and React Query caching with optimistic updates, so users see changes instantly without waiting for API responses.",
       "Expanded trading capabilities by delivering end-to-end support for Request for Quote (RFQ) and tokenized equities, enabling the platform to support new institutional trading products.",
-    ],
-    tags: ["React", "React Query", "WebSockets", "TypeScript"],
-  },
-  {
-    role: "Software Developer",
-    org: "Stealth Startup",
-    dates: "",
-    bullets: [
       "Built a full-stack solution enabling admins to modify user permissions, including a backend API, approval handler, and a frontend React Query mutation for seamless role management.",
       "Optimized user authentication, reducing signup time by integrating three efficient authentication methods.",
       "Reduced page load times by implementing bulk pending approvals to avoid N+1 query problems across multiple approval types.",
     ],
-    tags: ["React Query", "Authentication", "API design"],
+    tags: ["React", "React Query", "WebSockets", "TypeScript", "Authentication", "API design"],
   },
   {
     role: "Full Stack Developer",
